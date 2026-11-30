@@ -48,3 +48,7 @@ The Gemini API key is stored locally in Streamlit secrets and should never be co
 Deval Patil
 
 QA Engineer | Manual Testing | Automation Testing | API Testing | AI-Powered QA Projects
+
+## Application Screenshot
+
+![AI Test Case Generator](screenshots/ai-test-case-generator.png)
