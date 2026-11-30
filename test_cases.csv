@@ -1,0 +1,6 @@
+test_case_id,scenario,test_data,expected_result,priority
+TC1,Reset password using registered email,Valid registered email,Password reset link should be sent,High
+TC2,Reset password using unregistered email,Unregistered email,Appropriate response should be displayed,High
+TC3,Submit password reset with blank email,Blank email,Required field validation should appear,High
+TC4,Enter invalid email format,abc123,Invalid email message should appear,Medium
+TC5,Submit multiple reset requests,Repeated reset requests,System should handle repeated requests safely,Medium
